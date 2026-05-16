@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Страница</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container">
+      <!-- Логотип или название -->
+      <a class="navbar-brand font-weight-bold" href="#"><span
+          style="font-family: 'BERNIERDISTRESSED', sans-serif">Logo</span></a>
+
+      <!-- Кнопка для мобильных -->
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarMenu">
+        <span сlass="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Меню -->
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <!-- 3 пункта меню по центру -->
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="#about">О чем курс</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#details">Записаться на курс</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#audience">Контакты</a>
+          </li>
+        </ul>
+
+        <!-- Иконки мессенджеров справа -->
+        <div class="navbar-nav">
+          <a class="nav-link" href="https://t.me/yourlink" target="_blank" title="Telegram"><i
+              class="fab fa-telegram-plane fa-lg"></i></a>
+          <a class="nav-link" href="https://wa.me/79991234567" target="_blank" title="WhatsApp"><i
+              class="fab fa-whatsapp fa-lg"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Секция 1: Заголовок + описание -->
+
+    <section id="about" class="py-5">
+      <div class="container-fluid content">
+        <div class="row align-items-center">
+          <!-- align-items-center = вертикальное центрирование -->
+          <!-- Текст слева -->
+          <div class="col-lg-6">
+            <h1 class="h1">Петербург</h1>
+            <h2 class="h2">сквозь года</h2>
+            <h3 class="h3"><b>с Владимиром Заруцким</b></h3>
+
+            <ul class="list-unstyled orange-markers">
+              <li class="mb-3">
+                Нарисуйте <span class="gradient-text">12 пейзажей:</span> от
+                ретро Петербурга до сегодняшних дней
+              </li>
+              <li class="mb-3">
+                Изучите<span class="gradient-text">способы передачи особенностей архитектуры</span>с помощью акварели
+              </li>
+              <li class="mb-3">
+                Научитесь передавать<span class="gradient-text">художественные образы и замыслы</span>
+              </li>
+            </ul>
+            <button type="button" class="btn btn-warning">
+              узнать подробности
+            </button>
+          </div>
+
+          <!-- Картинка справа -->
+          <div class="col-lg-6">
+            <img src="img/img-2x-scale-2_00x.png" alt="Петербург" class="img-fluid rounded shadow" />
+          </div>
+        </div>
+
+        <!-- 4 блока выходящие вниз -->
+        <div class="row position-absolute w-100" style="bottom: -70px">
+          <div class="row position-absolute w-100" style="bottom: -70px;">
+            <div class="col-md-3">
+              <div class="overflow-card"><span class="gradient-text">Материал:</span><br /> акварель</div>
+            </div>
+            <div class="col-md-3">
+              <div class="overflow-card"><span class="gradient-text">Количество картин:</span><br /> 12</div>
+            </div>
+            <div class="col-md-3">
+              <div class="overflow-card"><span class="gradient-text">Продолжительность курса:</span><br /> 20 часов
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="overflow-card"><span class="gradient-text">Доступ:</span><br /> бессрочный</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section2 py-5">
+      <div class="container">
+        <div class="row align-items-center no-gutters"> <!-- no-gutters убирает отступы между колонками -->
+
+          <!-- Первый блок (шире, меньше по высоте) -->
+          <div class="col-md-8">
+            <div class="section2-title h-100 p-4 d-flex flex-column justify-content-center">
+              <h2 class="h2 mb-3"><span class="special-letter">д</span>ля кого будет</h2>
+              <h2 class="h2 mb-4">полезен курс</h2>
+
+              <div class="description-text">
+                <p class="lead mb-4">
+                  На моем курсе «Петербург сквозь года с Владимиром Заруцким» вы научитесь рисовать акварелью городские
+                  пейзажи. Этот курс для тех, кто хочет <span class="gradient-text">научиться или усовершенствовать свои
+                    навыки в акварели</span>. Уверен, вам понравится!
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Второй блок (уже, выше) -->
+          <div class="col-md-4">
+            <div class="section2-div2 h-100">
+              <img src="img/img-2x-scale-2_00x.jpg" alt="Петербург" class="img-fluid w-100 h-100 object-fit-cover">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Материалы для курса -->
+    <section class="materials-section py-5">
+      <div class="container">
+        <!-- Заголовок секции -->
+        <div class="row justify-content-center mb-5">
+          <div class="col-12 text-center">
+            <h2 class="display-5 font-weight-bold">Материалы на курс</h2>
+          </div>
+        </div>
+
+        <!-- 4 карточки с материалами -->
+        <div class="row justify-content-center">
+
+          <!-- Карточка 1: Краски -->
+          <div class="col-6 col-md-3 mb-4 mb-md-0">
+            <div class="material-card text-center p-4">
+              <!-- Иконка -->
+              <div class="material-icon mb-3">
+                <img src="img/1.png" alt="Краски" class="custom-icon" style="width: 60px; height: 60px;">
+              </div>
+
+              <!-- Заголовок -->
+              <h3 class="material-title h5 mb-3">Краски</h3>
+
+              <!-- Кнопка и выпадающий список -->
+              <div class="dropdown">
+                <button class="btn btn-outline-primary btn-sm dropdown-toggle" type="button" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false">
+                  Список красок
+                </button>
+
+                <!-- Выпадающий список -->
+                <div class="dropdown-menu p-3 " style="min-width: 500px;">
+                  <h6 class="dropdown-header font-weight-bold mb-2">СПИСОК КРАСОК</h6>
+                  <div class="dropdown-item-text">
+                    <ul class="list-unstyled mb-0 orange-markers two-columns">
+                      <li>Кобальт лазурно-голубой</li>
+                      <li>Горизонт синий</li>
+                      <li>Кобальт бирюзовый</li>
+                      <li>Церулеум</li>
+                      <li>Сиена натуральная</li>
+                      <li>Охра красная</li>
+                      <li>Сиена жженая</li>
+                      <li>Пиррол оранжевый</li>
+                      <li>Кадмий красный светлый</li>
+                      <li>Опера</li>
+                      <li>Кобальт</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Карточка 2: Кисти -->
+          <div class="col-6 col-md-3 mb-4 mb-md-0">
+            <div class="material-card text-center p-4">
+              <div class="material-icon mb-3">
+                <img src="img/2.png" alt="Кисти" class="custom-icon" style="width: 60px; height: 60px;">
+              </div>
+
+              <h3 class="material-title h5 mb-3">Кисти</h3>
+
+              <div class="dropdown">
+                <button class="btn btn-outline-primary btn-sm dropdown-toggle" type="button" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false">
+                  Список кистей
+                </button>
+
+                <div class="dropdown-menu p-3" style="min-width: 250px;">
+                  <h6 class="dropdown-header font-weight-bold mb-2">СПИСОК КИСТЕЙ</h6>
+                  <div class="dropdown-item-text">
+                    <ul class="list-unstyled mb-0 orange-markers">
+                      <li>Флейц №30 (коза)</li>
+                      <li>Круглая №9 (белка)</li>
+                      <li>Плоская №12 (колонок)</li>
+                      <li>Круглая №6 (белка)</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Карточка 3: Бумага -->
+          <div class="col-6 col-md-3 mb-4 mb-md-0">
+            <div class="material-card text-center p-4">
+              <div class="material-icon mb-3">
+                <img src="img/3.png" alt="Бумага" class="custom-icon" style="width: 60px; height: 60px;">
+              </div>
+
+              <h3 class="material-title h5 mb-3">Бумага</h3>
+              <p>300гр/м, хлопок Saunders<br>Waterford, Палаццо
+              </p>
+
+            </div>
+          </div>
+
+          <!-- Карточка 4: Карандаш -->
+          <div class="col-6 col-md-3 mb-4 mb-md-0">
+            <div class="material-card text-center p-4">
+              <div class="material-icon mb-3">
+                <img src="img/4.png" alt="Карандаш" class="custom-icon" style="width: 60px; height: 60px;">
+              </div>
+              <h3 class="material-title h5 mb-3">Карандаш 2B, 3B</h3>
+            </div>
+          </div>
+
+        </div>
+
+        <h4 class="h5 mb-3" style="text-align: center; margin-top: 30px;">Всё это рекомендации, не обязательно
+          использовать то же самое!</h4>
+
+      </div>
+
+      </div>
+    </section>
+
+    <!-- Секция тарифов с фоновым изображением -->
+    <section class="tariffs-section py-5 position-relative" id="tariffs">
+      <!-- Фоновое изображение -->
+      <div class="section-bg"></div>
+
+      <div class="container position-relative z-index-1">
+        <!-- Заголовок секции -->
+        <div class="row justify-content-center mb-5">
+          <div class="col-12 text-center">
+            <h2 class="display-4 font-weight-bold mb-3 text-white">Тарифы</h2>
+          </div>
+        </div>
+
+        <!-- Контейнер для карточек -->
+        <div class="row justify-content-center align-items-stretch">
+
+          <!-- Тариф 1: "Рисую сам" -->
+          <div class="col-md-6 col-lg-4 mb-4">
+            <div class="card tariff-card h-100 bg-white">
+              <!-- Рисунок над заголовком -->
+              <div class="tariff-image text-center py-4">
+                <!-- <img src="img/tariff-1.svg" alt="Рисую сам" class="img-fluid" style="max-height: 120px;"> -->
+                <h3 class="h3 font-weight-bold mb-3">РИСУЮ САМ</h3>
+              </div>
+
+              <div class="card-body py-3 text-center">
+                <!-- Список преимуществ -->
+                <img src="img/Kollaj.png" alt="VIP" class="img-fluid" style="max-height: 120px;">
+                <ul class="list-unstyled mb-4 tariff-features">
+                  <li class="py-2">
+                    <i class="fas fa-check text-success mr-2"></i>
+                    12 пейзажей: от ретро Петербурга до сегодняшних дней
+                  </li>
+                  <li class="py-2">
+                    <i class="fas fa-check text-success mr-2"></i>
+                    17 уроков : теория + практика + развивающие упражнения
+                  </li>
+                  <li class="py-2">
+                    <i class="fas fa-check text-success mr-2"></i>
+                    Личная часовая онлайн-консультация с экспертом курса
+                  </li>
+                </ul>
+
+                <!-- Цены в рублях -->
+                <div class="prices mb-3">
+                  <div class="old-price text-muted text-decoration-line-through mb-1">
+                    7 990 ₽
+                  </div>
+                  <div class="new-price display-4 font-weight-bold text-primary">
+                    4 990 <span class="currency">₽</span>
+                  </div>
+                  <div class="dollar-price h5 text-muted mt-2">
+                    ≈ $<span class="dollar-amount">71.29</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-footer bg-white py-4 text-center border-top-0">
+                <button class="btn btn-primary btn-lg px-5 tariff-button">
+                  Принять участие
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Тариф 2: "С поддержкой" (выделенный) -->
+          <div class="col-md-6 col-lg-4 mb-4">
+            <div class="card tariff-card h-100 bg-white popular">
+
+              <!-- Рисунок над заголовком -->
+              <div class="tariff-image text-center py-4">
+                <h3 class="h3 font-weight-bold mb-3">С ПОДДЕРЖКОЙ</h3>
+              </div>
+
+              <div class="card-body py-3 text-center">
+                <img src="img/Kollaj.png" alt="VIP" class="img-fluid" style="max-height: 120px;">
+                <ul class="list-unstyled mb-4 tariff-features">
+                  <li class="py-2">
+                    <i class="fas fa-check text-success mr-2"></i>
+                    12 пейзажей: от ретро Петербурга до сегодняшних дней
+                  </li>
+                  <li class="py-2">
+                    <i class="fas fa-check text-success mr-2"></i>
+                    17 уроков : теория + практика + развивающие упражнения
+                  </li>
+                  <li class="py-2">
+                    <i class="fas fa-check text-success mr-2"></i>
+                    Личная часовая онлайн-консультация с экспертом курса
+                  </li>
+                  <li class="py-2">
+                    <i class="fas fa-check text-success mr-2"></i>
+                    +1000 бонусных рублей! Можно потратить при покупке курса на следующем марафоне. Сгорают через 3
+                    месяца
+                  </li>
+                </ul>
+
+                <div class="prices mb-3">
+                  <div class="old-price text-muted text-decoration-line-through mb-1">
+                    9 990 ₽
+                  </div>
+                  <div class="new-price display-4 font-weight-bold text-primary">
+                    5 990 <span class="currency">₽</span>
+                  </div>
+                  <div class="dollar-price h5 text-muted mt-2">
+                    ≈ $<span class="dollar-amount">85.57</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-footer bg-white py-4 text-center border-top-0">
+                <button class="btn btn-primary btn-lg px-5 tariff-button">
+                  Принять участие
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Тариф 3: "VIP" -->
+          <div class="col-md-6 col-lg-4 mb-4">
+            <div class="card tariff-card h-100 bg-white">
+              <!-- Рисунок над заголовком -->
+              <div class="tariff-image text-center py-4">
+                <h3 class="h3 font-weight-bold mb-3">VIP</h3>
+              </div>
+
+              <div class="card-body py-3 text-center">
+                <img src="img/Kollaj.png" alt="VIP" class="img-fluid" style="max-height: 120px;">
+
+                <ul class="list-unstyled mb-4 tariff-features">
+                  <li class="py-2">
+                    <i class="fas fa-check text-success mr-2"></i>
+                    12 пейзажей: от ретро Петербурга до сегодняшних дней
+                  </li>
+                  <li class="py-2">
+                    <i class="fas fa-check text-success mr-2"></i>
+                    17 уроков : теория + практика + развивающие упражнения
+                  </li>
+                  <li class="py-2">
+                    <i class="fas fa-check text-success mr-2"></i>
+                    Личная часовая онлайн-консультация с экспертом курса
+                  </li>
+                </ul>
+
+                <div class="prices mb-3">
+                  <div class="old-price text-muted text-decoration-line-through mb-1">
+                    22 980 ₽
+                  </div>
+                  <div class="new-price display-4 font-weight-bold text-primary">
+                    15 990 <span class="currency">₽</span>
+                  </div>
+                  <div class="dollar-price h5 text-muted mt-2">
+                    ≈ $<span class="dollar-amount">228.43</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-footer bg-white py-4 text-center border-top-0">
+                <button class="btn btn-primary btn-lg px-5 tariff-button">
+                  Принять участие
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Переключатель валют -->
+        <div class="row justify-content-center mt-4">
+          <div class="col-auto">
+            <div class="currency-switch btn-group" role="group">
+              <button type="button" class="btn btn-outline-light active" data-currency="rub">
+                ₽ Рубли
+              </button>
+              <button type="button" class="btn btn-outline-light" data-currency="usd">
+                $ Доллары
+              </button>
+              <button type="button" class="btn btn-outline-light" data-currency="eur">
+                € Евро
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <!-- Секция 4: FAQ (аккордеон) -->
+    <section id="faq" class="py-5 bg-light">
+      <div class="container-fluid">
+        <div class="accordion" id="accordionExample">
+          <h2 class="accordion-title">Частые вопросы</h2>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-toggle="collapse" data-target="#collapseOne"
+                aria-expanded="true" aria-controls="collapseOne">
+                Я совсем не умею рисовать. Стоит ли мне идти на курс?
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" data-parent="#accordionExample">
+              <div class="accordion-body">
+                <p>
+                  Конечно стоит! Курс специально построен так что сначала идут
+                  простые картины а потом более сложные, так что вы успеете
+                  влиться в процесс и достичь высоких результатов! <br />Для
+                  опытных художников курс также будет полезен. Вы сможете ещё
+                  больше отработать технику, а также увеличить свою
+                  насмотренность.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-toggle="collapse" data-target="#collapseTwo"
+                aria-expanded="false" aria-controls="collapseTwo">
+                Как устроена обратная связь?
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-parent="#accordionExample">
+              <div class="accordion-body">
+                <p>
+                  В конце урока вы выложите фотографию своей работы. У
+                  преподавателя будет возможность оставить к вашей работе
+                  текстовый, графический (пометки на рисунке), а также
+                  аудио-комментарий. <br />В нижней части каждого урока будет
+                  блок комментариев, где можно задавать любые вопросы по
+                  обучению.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Подключи Font Awesome для иконок (в head) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- Скрипты -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+
+  <script src="/js/tariffs.js">
+
+  </script>
+
+</body>
+
+</html>

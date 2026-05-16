@@ -1,0 +1,534 @@
+@font-face {
+    font-family: 'BERNIERDISTRESSED';
+    src: url('/fonts/BERNIERDISTRESSED-REGULAR.OTF') format('woff2'),
+         url('fonts/BERNIERDISTRESSED-Regular.woff') format('woff'),
+         url('fonts/BERNIERDISTRESSED-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+/* ===== БАЗОВЫЕ СТИЛИ ===== */
+body {
+    padding-top: 70px; /* Высота меню */
+    font-family: PT Sans;
+}
+
+.h1, .h2, .h3, .btn {
+    text-transform: uppercase;
+}
+
+/* ===== ТИПОГРАФИЯ ===== */
+.h1 {
+    font-family: 'BERNIERDISTRESSED';
+    font-size: 68px;
+    color: #CD8D6B;
+}
+
+.h2 {
+    font-size: 44px;
+    color: #CD8D6B;
+}
+
+.h3 {
+    color: #51839E;
+    font-size: 28px;
+}
+
+.special-letter {
+    font-family: 'BERNIERDISTRESSED';
+    font-size: 38px;
+}
+
+.gradient-text {
+    color: #51839E;
+}
+
+.font-weight-bold {
+    font-family: 'BERNIERDISTRESSED';
+    font-size: 28px;
+    color: white;
+}
+
+/* ===== КОМПОНЕНТЫ ===== */
+/* Навигация */
+.navbar {
+    padding: 15px 0;
+    transition: all 0.3s ease;
+}
+
+.navbar.scrolled {
+    padding: 10px 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.nav-link {
+    color: #333 !important;
+    font-weight: 600;
+    margin: 0 15px;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #FF883A !important;
+}
+
+.nav-link.active {
+    color: #FF883A !important;
+}
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #FF883A;
+}
+
+/* Иконки мессенджеров */
+.navbar-nav .nav-link i {
+    color: #333;
+    transition: all 0.3s;
+    margin: 0 5px;
+}
+
+.navbar-nav .nav-link:hover i.fa-telegram-plane {
+    color: #0088cc;
+}
+
+.navbar-nav .nav-link:hover i.fa-whatsapp {
+    color: #25D366;
+}
+
+/* Кнопки */
+.btn-warning {
+    color: white;
+    background-color: #FF883A;
+    padding: 10px 30px;
+    font-size: 14px;
+    border: none;
+}
+
+.btn-outline-primary {
+    border-radius: 20px;
+    padding: 0.4rem 1.2rem;
+    font-size: 0.85rem;
+    border-width: 1px;
+}
+
+.tariff-button {
+    background-color: #FF883A;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: 600;
+    padding: 15px 40px;
+    transition: all 0.3s ease;
+    min-width: 200px;
+}
+
+/* Оранжевые маркеры (общие для всех списков) */
+li {
+    padding-left: 26px; /* Расстояние от маркера до текста */
+}
+
+.orange-markers {
+    list-style: none;
+    padding-left: 0;
+}
+
+.orange-markers li {
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 4px;
+    font-size: 0.9rem;
+    line-height: 1.2;
+    color: #444;
+}
+
+.orange-markers li::before {
+    content: "•";
+    color: #FF883A;
+    font-size: 16px;
+    position: absolute;
+    left: 0;
+    top: -5px;
+    line-height: 1;
+}
+
+/* ===== РАЗДЕЛЫ И СЕКЦИИ ===== */
+.content {
+    background-image: url(/img/bg\ head.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 400px;
+}
+
+.col-lg-6 {
+    padding-left: 200px;
+    padding-bottom: 150px;
+}
+
+.col-md-8 {
+    background-size: cover;
+    background-position: center;
+}
+
+/* Секция 2 (две колонки) */
+.section2-title {
+    background-image: url(/img/bg.jpg);
+    min-height: 400px;
+    height: 100%;
+    border: 4px solid #FF883A;
+    border-right: none;
+    padding-left: 40px;
+    justify-content: space-between;
+}
+
+.section2-div2 {
+    min-height: 500px;
+    height: 100%;
+    border: 4px solid #FF883A;
+}
+
+.description-text {
+    max-width: 90%;
+}
+
+.painting-info {
+    font-size: 0.9rem;
+}
+
+/* Карточка с оверфлоу */
+.overflow-card {
+    background-image: url(/img/d.png);
+    border: 4px solid #FF883A;
+    padding: 20px;
+    height: 100px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    max-width: 200px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.position-absolute {
+    position: absolute !important;
+    bottom: -60px !important;
+    left: 0 !important;
+    right: 0 !important;
+    z-index: 10 !important;
+}
+
+/* ===== БЛОК "МАТЕРИАЛЫ НА КУРС" ===== */
+.material-card {
+    background: white;
+    border-radius: 12px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #f0f0f0;
+}
+
+.material-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80px;
+}
+
+.custom-icon {
+    object-fit: contain;
+}
+
+.material-title {
+    color: #0088cc;
+    font-weight: 600;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Выпадающие списки */
+.dropdown-menu {
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border: 1px solid rgba(0,0,0,0.1);
+}
+
+.dropdown-header {
+    color: #333;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Двухколоночные списки */
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem 1.5rem;
+}
+
+.two-columns li {
+    margin-bottom: 0.25rem;
+    font-size: 0.85rem;
+}
+
+.object-fit-cover {
+    object-fit: cover;
+}
+
+/* ===== БЛОК "ТАРИФЫ" ===== */
+.tariffs-section {
+    position: relative;
+    background-image: url(/img/bg\ tarif.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.tariffs-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Карточки тарифов */
+.tariff-card {
+    border: none !important;
+    border-radius: 0 !important; /* Острые углы */
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+    overflow: hidden;
+    background: white;
+}
+
+.tariff-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.tariff-card.popular {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(0, 123, 255, 0.3);
+}
+
+/* Изображение в тарифах */
+.tariff-image {
+    background-color: #4f7290;
+    color: white;
+    font-family: 'BERNIERDISTRESSED';
+}
+
+/* Особые маркеры для тарифов */
+.tariff-features li {
+    text-align: left;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    padding: 8px 0;
+    border-bottom: 1px dashed #eee;
+    position: relative;
+    padding-left: 20px !important;
+    margin-bottom: 10px;
+}
+
+.tariff-features li:last-child {
+    border-bottom: none;
+}
+
+/* Скрываем FontAwesome иконки и используем кружки */
+.tariff-features i.fa-check {
+    display: none !important;
+}
+
+.tariff-features li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 10px;
+    width: 5px;
+    height: 5px;
+    background-color: #ff9900;
+    border-radius: 50%;
+    border: none;
+    box-sizing: border-box;
+}
+
+.tariff-card:hover .tariff-features li::before {
+    background-color: #ff6600;
+    transform: scale(1.2);
+    transition: all 0.3s ease;
+}
+
+/* Цены в тарифах */
+.old-price {
+    font-size: 1.2rem;
+    text-decoration-line-through;
+}
+
+.new-price {
+    color: #2c3e50 !important;
+    font-weight: 700;
+}
+
+.dollar-price {
+    color: #666;
+    font-weight: 500;
+}
+
+/* Переключатель валют */
+.currency-switch .btn {
+    border-radius: 0;
+    border-color: rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 8px 20px;
+}
+
+.currency-switch .btn.active {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: white;
+}
+
+.currency-switch .btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* ===== АККОРДЕОН ===== */
+.accordion {
+    background: transparent !important;
+    border: none !important;
+}
+
+.accordion-item {
+    border: 2px solid #FF883A !important;
+    margin-bottom: 20px !important;
+    overflow: hidden;
+    background: white;
+}
+
+.accordion-button {
+    border-radius: 8px 8px 0 0 !important;
+    border: none !important;
+    width: 100%;
+    background-color: transparent !important;
+}
+
+.accordion-title {
+    color: #CD8D6B;
+    font-size: 38px;
+    text-align: center;
+}
+
+/* ===== АДАПТИВНОСТЬ ===== */
+@media (max-width: 992px) {
+    .navbar-nav {
+        text-align: center;
+        padding: 20px 0;
+    }
+    
+    .navbar-nav .nav-link {
+        margin: 10px 0;
+    }
+    
+    .navbar-nav .nav-link i {
+        margin: 0 10px;
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .section2-title,
+    .section2-div2 {
+        min-height: 300px;
+        border-right: 4px solid #FF883A;
+    }
+    
+    .row > div {
+        margin-bottom: 1rem;
+    }
+    
+    .material-card {
+        margin-bottom: 1.5rem;
+    }
+    
+    .custom-icon {
+        width: 50px !important;
+        height: 50px !important;
+    }
+    
+    .material-title {
+        min-height: auto;
+        font-size: 1rem;
+    }
+    
+    .dropdown-menu {
+        position: fixed !important;
+        top: 50% !important;
+        left: 50% !important;
+        transform: translate(-50%, -50%) !important;
+        width: 90% !important;
+        max-width: 300px;
+    }
+    
+    .display-4 {
+        font-size: 2.5rem;
+    }
+    
+    .tariff-card.popular {
+        order: -1;
+    }
+    
+    .tariff-image img {
+        max-height: 100px !important;
+    }
+    
+    .tariff-features li {
+        padding-left: 24px !important;
+        font-size: 0.9rem;
+    }
+    
+    .tariff-features li::before {
+        width: 8px;
+        height: 8px;
+        top: 10px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .col-6 {
+        width: 50%;
+    }
+    
+    .material-card {
+        padding: 1.5rem 1rem !important;
+    }
+    
+    .custom-icon {
+        width: 45px !important;
+        height: 45px !important;
+    }
+    
+    .col-md-6 {
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto 1.5rem;
+    }
+    
+    .currency-switch .btn {
+        padding: 6px 12px;
+        font-size: 0.9rem;
+    }
+}
